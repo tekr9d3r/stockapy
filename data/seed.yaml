@@ -1744,11 +1744,11 @@ opportunities:
     manual:
       apy_base: null
       apy_reward: null
-      apy_total: 3.09
+      apy_total: 4.85
       tvl_usd: null
-      checked_at: 2026-12-01
+      checked_at: 2026-12-08
       note: >-
-        Rate read from Kraken's own xStocks Earn page on 1 Dec 2026. Kraken has no
+        Rate read from Kraken's own xStocks Earn page on 8 Dec 2026. Kraken has no
         public earn API — its Earn endpoint needs an authenticated key — so this is
         hand-entered and will go stale between checks. Kraken does not split it into
         interest and incentive, so the split is unknown rather than zero.
@@ -1771,11 +1771,11 @@ opportunities:
     manual:
       apy_base: null
       apy_reward: null
-      apy_total: 3.93
+      apy_total: 4.84
       tvl_usd: null
-      checked_at: 2026-12-01
+      checked_at: 2026-12-08
       note: >-
-        Rate read from Kraken's own xStocks Earn page on 1 Dec 2026. Kraken has no
+        Rate read from Kraken's own xStocks Earn page on 8 Dec 2026. Kraken has no
         public earn API — its Earn endpoint needs an authenticated key — so this is
         hand-entered and will go stale between checks. Kraken does not split it into
         interest and incentive, so the split is unknown rather than zero.
@@ -1798,11 +1798,11 @@ opportunities:
     manual:
       apy_base: null
       apy_reward: null
-      apy_total: 3.92
+      apy_total: 4.85
       tvl_usd: null
-      checked_at: 2026-12-01
+      checked_at: 2026-12-08
       note: >-
-        Rate read from Kraken's own xStocks Earn page on 1 Dec 2026. Kraken has no
+        Rate read from Kraken's own xStocks Earn page on 8 Dec 2026. Kraken has no
         public earn API — its Earn endpoint needs an authenticated key — so this is
         hand-entered and will go stale between checks. Kraken does not split it into
         interest and incentive, so the split is unknown rather than zero.
