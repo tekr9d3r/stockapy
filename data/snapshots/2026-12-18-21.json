@@ -1,0 +1,579 @@
+{
+  "fetchedAt": "2026-12-18T21:07:19.928Z",
+  "sources": {
+    "defillama": {
+      "ok": true,
+      "count": 28
+    },
+    "aave": {
+      "ok": true,
+      "count": 7
+    },
+    "morpho": {
+      "ok": true,
+      "count": 12
+    },
+    "krakenInk": {
+      "ok": true,
+      "count": 3
+    }
+  },
+  "snapshots": [
+    {
+      "opportunityId": "kamino-xstocks-nvdax",
+      "apyTotal": 0.00166,
+      "apyBase": 0.00166,
+      "apyReward": 0,
+      "tvlUsd": 1574315,
+      "ltv": 0.55,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-tslax",
+      "apyTotal": 0.00303,
+      "apyBase": 0.00303,
+      "apyReward": 0,
+      "tvlUsd": 2407449,
+      "ltv": 0.55,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-aaplx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 192730,
+      "ltv": 0.4,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-googlx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 1881386,
+      "ltv": 0.6,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-mstrx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 5189635,
+      "ltv": 0.3,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-crclx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 2164819,
+      "ltv": 0.3,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-hoodx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 255716,
+      "ltv": 0.3,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-spyx",
+      "apyTotal": 0.09321,
+      "apyBase": 0.09321,
+      "apyReward": 0,
+      "tvlUsd": 3320288,
+      "ltv": 0.73,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-xstocks-qqqx",
+      "apyTotal": 0.11439,
+      "apyBase": 0.11439,
+      "apyReward": 0,
+      "tvlUsd": 2878569,
+      "ltv": 0.7,
+      "borrowApr": 6.20821,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-sentora-nvdax",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 2951391,
+      "ltv": 0.62,
+      "borrowApr": 1.2042,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-sentora-spyx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 3576436,
+      "ltv": 0.72,
+      "borrowApr": 1.2042,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "kamino-sentora-qqqx",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 1934613,
+      "ltv": 0.7,
+      "borrowApr": 1.2042,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-nvdax-usdc",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 693213,
+      "ltv": 0.65,
+      "borrowApr": 4.55021,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-nvdax-jupusd",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 44429,
+      "ltv": 0.65,
+      "borrowApr": 7.80914,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-tslax-usdc",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 661362,
+      "ltv": 0.65,
+      "borrowApr": 4.55021,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-tslax-jupusd",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 127899,
+      "ltv": 0.65,
+      "borrowApr": 7.80914,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-spyx-usdc",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 6883809,
+      "ltv": 0.75,
+      "borrowApr": 4.55021,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-spyx-jupusd",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 320982,
+      "ltv": 0.75,
+      "borrowApr": 7.80914,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-qqqx-usdc",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 461084,
+      "ltv": 0.75,
+      "borrowApr": 4.55021,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "jupiter-qqqx-jupusd",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 84250,
+      "ltv": 0.75,
+      "borrowApr": 7.80914,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-supernvda",
+      "apyTotal": 3.81603,
+      "apyBase": 0,
+      "apyReward": 3.81603,
+      "tvlUsd": 356256,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-supertsla",
+      "apyTotal": 3.81603,
+      "apyBase": 0,
+      "apyReward": 3.81603,
+      "tvlUsd": 255681,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-supergoogl",
+      "apyTotal": 6.02733,
+      "apyBase": 2.2113,
+      "apyReward": 3.81603,
+      "tvlUsd": 308436,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-superaapl",
+      "apyTotal": 6.99636,
+      "apyBase": 3.18033,
+      "apyReward": 3.81603,
+      "tvlUsd": 87254,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-supermeta",
+      "apyTotal": 6.01754,
+      "apyBase": 2.20151,
+      "apyReward": 3.81603,
+      "tvlUsd": 82379,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-superamzn",
+      "apyTotal": 6.02514,
+      "apyBase": 2.20912,
+      "apyReward": 3.81603,
+      "tvlUsd": 32280,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-supermsft",
+      "apyTotal": 6.37232,
+      "apyBase": 2.55629,
+      "apyReward": 3.81603,
+      "tvlUsd": 76148,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "superform-superspcx",
+      "apyTotal": 4.46901,
+      "apyBase": 0.65299,
+      "apyReward": 3.81603,
+      "tvlUsd": 208475,
+      "ltv": null,
+      "borrowApr": null,
+      "source": "defillama",
+      "fetchedAt": "2026-12-18T21:07:20.438Z"
+    },
+    {
+      "opportunityId": "aave-v4-nvdac",
+      "apyTotal": 2.0952890388920857,
+      "apyBase": 0,
+      "apyReward": 2.0952890388920857,
+      "tvlUsd": 6988374.825,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-tslac",
+      "apyTotal": 2.5001561195923334,
+      "apyBase": 0,
+      "apyReward": 2.5001561195923334,
+      "tvlUsd": 1151707.6439,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-aaplc",
+      "apyTotal": 2.5001561058938075,
+      "apyBase": 0,
+      "apyReward": 2.5001561058938075,
+      "tvlUsd": 1241168.1299,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-googlc",
+      "apyTotal": 2.099205894660267,
+      "apyBase": 0,
+      "apyReward": 2.099205894660267,
+      "tvlUsd": 8155898.5008,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-msftc",
+      "apyTotal": 2.500156113324241,
+      "apyBase": 0,
+      "apyReward": 2.500156113324241,
+      "tvlUsd": 403300.4937,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-metac",
+      "apyTotal": 2.1942369413648826,
+      "apyBase": 0,
+      "apyReward": 2.1942369413648826,
+      "tvlUsd": 5972470.7601,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "aave-v4-amznc",
+      "apyTotal": 2.5001560956200173,
+      "apyBase": 0,
+      "apyReward": 2.5001560956200173,
+      "tvlUsd": 710387.0642,
+      "ltv": 0.65,
+      "borrowApr": 3.9180722342269587,
+      "source": "aave_api",
+      "fetchedAt": "2026-12-18T21:07:20.792Z"
+    },
+    {
+      "opportunityId": "morpho-nvda-usdg-robinhood",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 449972.89542364236,
+      "ltv": 0.625,
+      "borrowApr": 17.032555258347582,
+      "lendApy": 12.396036420181694,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-spcx-usdg-robinhood",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 1249902.4749593933,
+      "ltv": 0.625,
+      "borrowApr": 16.811198385471744,
+      "lendApy": 11.3758716647957,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-googl-usdg-robinhood",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 533159.6484875992,
+      "ltv": 0.625,
+      "borrowApr": 10.435153637236825,
+      "lendApy": 4.3218503714348895,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-wspyx-ausd-ethereum",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 435186.62845333834,
+      "ltv": 0.86,
+      "borrowApr": 38.152907557517715,
+      "lendApy": 29.695172049448843,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-aapl-usdg-robinhood",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 485553.93798665854,
+      "ltv": 0.625,
+      "borrowApr": 14.44816958905295,
+      "lendApy": 9.422765699305941,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-nvda-usdg-robinhood-2",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 827.0475222813496,
+      "ltv": 0.625,
+      "borrowApr": 0.03189497920560349,
+      "lendApy": 0.002636649342987809,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-spy-usdg-robinhood",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 7923.989229203401,
+      "ltv": 0.625,
+      "borrowApr": 22.43629205505455,
+      "lendApy": 20.462798572980496,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-spcxc-usdc-base",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 53954.11793727691,
+      "ltv": 0.625,
+      "borrowApr": 6.792352469505487,
+      "lendApy": 6.145818275529486,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-aaplc-usdc-base",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 12337.782041658758,
+      "ltv": 0.625,
+      "borrowApr": 2.5833592872045332,
+      "lendApy": 1.0870107417653871,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-googlc-usdc-base",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 11688.45348059835,
+      "ltv": 0.77,
+      "borrowApr": 6.808902535978794,
+      "lendApy": 6.168072325171397,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-nvda-usdg-robinhood-3",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 221970.55418493645,
+      "ltv": 0.625,
+      "borrowApr": 1.4520619738327294,
+      "lendApy": 1.304919116720741,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "morpho-nvdac-usdc-base",
+      "apyTotal": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "tvlUsd": 1721.2166762443928,
+      "ltv": 0.625,
+      "borrowApr": 6.819802508560521,
+      "lendApy": 6.195747483641127,
+      "source": "morpho_api",
+      "fetchedAt": "2026-12-18T21:07:21.219Z"
+    },
+    {
+      "opportunityId": "kraken-vault-nvdax",
+      "apyTotal": null,
+      "apyBase": null,
+      "apyReward": null,
+      "tvlUsd": 2515244.339338481,
+      "source": "onchain",
+      "fetchedAt": "2026-12-18T21:07:22.018Z"
+    },
+    {
+      "opportunityId": "kraken-vault-spyx",
+      "apyTotal": null,
+      "apyBase": null,
+      "apyReward": null,
+      "tvlUsd": 2178151.029669217,
+      "source": "onchain",
+      "fetchedAt": "2026-12-18T21:07:22.018Z"
+    },
+    {
+      "opportunityId": "kraken-vault-qqqx",
+      "apyTotal": null,
+      "apyBase": null,
+      "apyReward": null,
+      "tvlUsd": 1957715.69005127,
+      "source": "onchain",
+      "fetchedAt": "2026-12-18T21:07:22.018Z"
+    }
+  ]
+}
